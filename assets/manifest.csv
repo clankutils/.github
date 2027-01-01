@@ -8,15 +8,15 @@ clankutils/.github,profile,assets/profile/compact-dark.png,960,328,71023,assets/
 clankutils/.github,profile,assets/profile/compact-light.png,960,328,68443,assets/source/profile/compact-light.svg,Workshop,MIT,2ed205b3c304ef8ce90a03ae7ff99b5ca392a0be4dc5e1d826d100ca147871c5
 clankutils/clankutils,social preview,assets/social/clankutils.png,1280,640,139922,assets/source/social/clankutils.svg,Workshop,MIT,c04508892b8b442c6870a4c9243e453d0ca13e54d453ae22a2f8eac0feb0fa52
 clankutils/core,social preview,assets/social/core.png,1280,640,145776,assets/source/social/core.svg,Workshop,MIT,94d37f59a142befaf97ce424c55955e85733c7b4853cc280da4242c9ecf11841
-clankutils/preflight,social preview,assets/social/preflight.png,1280,640,150457,assets/source/social/preflight.svg,Workshop,MIT,f43b61fe2aba3782962a37429db2bc5a98d7c709f814f64c29402018395ed691
-clankutils/watch,social preview,assets/social/watch.png,1280,640,131739,assets/source/social/watch.svg,Workshop,MIT,26962998807c85b2e0f4cb13ee9f654ebe54bf16dd6da7fb4b50e88fbb0e8d12
-clankutils/index,social preview,assets/social/index.png,1280,640,131498,assets/source/social/index.svg,Workshop,MIT,4692635d0fab570627391da702367f1e75498dc9f8d98d2ffdbacaf5a9a56b8c
-clankutils/rolodex,social preview,assets/social/rolodex.png,1280,640,149852,assets/source/social/rolodex.svg,Workshop,MIT,682c55fecb8858435a4a04afd28310b3250de4e7e3f0ff76a2b86a17e247fadc
-clankutils/board,social preview,assets/social/board.png,1280,640,133012,assets/source/social/board.svg,Workshop,MIT,8c83b12892ee4b9fb9af5762c2e3f251e460d17818c1dbf2ce442f531d395975
-clankutils/media,social preview,assets/social/media.png,1280,640,146909,assets/source/social/media.svg,Workshop,MIT,135344ab65aee39c11f72263823d756bf286381e127a5e20367ed19cb42f3e28
-clankutils/books,social preview,assets/social/books.png,1280,640,152787,assets/source/social/books.svg,Workshop,MIT,21c7c25d2c53dd069f724df64f7cbcfa2596f173b75c1560c13674cb3f6ccf98
-clankutils/sessions,social preview,assets/social/sessions.png,1280,640,129869,assets/source/social/sessions.svg,Workshop,MIT,3ad8a1495b831a9b426b14864dd973cc7c160e66aacf8f43c0c9712541bbdf89
-clankutils/eval,social preview,assets/social/eval.png,1280,640,126820,assets/source/social/eval.svg,Workshop,MIT,006f512dc70262cfa2a99e0dfe58781868625b435f9eb6353a5d0a31677a885e
-clankutils/meter,social preview,assets/social/meter.png,1280,640,134901,assets/source/social/meter.svg,Workshop,MIT,1f0ff0a15fe02ffd2acae56341aa03b1330066193b91757e892396b276f1bb6c
+clankutils/preflight,social preview,assets/social/preflight.png,1280,640,146957,assets/source/social/preflight.svg,Workshop,MIT,01ca96d2b0b6bd2512d57acfaeda9a8390effb4079b9c2ee7d875036511c9681
+clankutils/watch,social preview,assets/social/watch.png,1280,640,127640,assets/source/social/watch.svg,Workshop,MIT,7ef381be33cec26dc5f0e97b7c4fd0318a0536643aae90a2daa4ca862d8e76d6
+clankutils/index,social preview,assets/social/index.png,1280,640,126939,assets/source/social/index.svg,Workshop,MIT,dde37810aa75308c522edfb6f54b098ad24d8caf3e35e0d81b89723738662ef7
+clankutils/rolodex,social preview,assets/social/rolodex.png,1280,640,145521,assets/source/social/rolodex.svg,Workshop,MIT,767f640f3bf1d23f1d8f8462c00819d2e29cedc58c4475c7807cbace2bd781d2
+clankutils/board,social preview,assets/social/board.png,1280,640,128766,assets/source/social/board.svg,Workshop,MIT,d8133850565d873af9c45f06fd534d2cb814501519f9e913d4e6098977eb2500
+clankutils/media,social preview,assets/social/media.png,1280,640,143076,assets/source/social/media.svg,Workshop,MIT,5ec03745d60ae1489eb498d2c4ff623aabed24a63a1970ef296b3bff8eae799c
+clankutils/books,social preview,assets/social/books.png,1280,640,149622,assets/source/social/books.svg,Workshop,MIT,30fbfcf1442a4b7747b3cefb1a5e43e628220c88c024e2337884c9d87f4a5964
+clankutils/sessions,social preview,assets/social/sessions.png,1280,640,127020,assets/source/social/sessions.svg,Workshop,MIT,6d139dfbadef92d1b43768d94966aceff5bf6c7074b85a799c7ee93e111cd3d4
+clankutils/eval,social preview,assets/social/eval.png,1280,640,123150,assets/source/social/eval.svg,Workshop,MIT,5c2c417f2b6e31ed71d5835d88b150720a782a7086523ead500a5a441157a7d4
+clankutils/meter,social preview,assets/social/meter.png,1280,640,130657,assets/source/social/meter.svg,Workshop,MIT,425b883110cae89903bb6a8525bfe406e30bc0b912533e700d5ca35c07b4a59f
 clankutils/switchboard,social preview,assets/social/switchboard.png,1280,640,141688,assets/source/social/switchboard.svg,Signal,AGPL-3.0-only,53e297443da61c6dcaef26bbbab658c6b29a7968ccfaa44e33dc65a77a4ae6fd
 clankutils/ticker,social preview,assets/social/ticker.png,1280,640,74218,assets/source/social/ticker.svg,Case Notes,MIT,c14e7609d8ef29786b0b4e6098d04953ce9a2230d7a77c0dcad9c1d33ff5abc7
